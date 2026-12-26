@@ -1,0 +1,8 @@
+# never commit keys or personal media
+secrets.h
+*.token
+*.gif
+*.mjpeg
+*.mp4
+build/
+__pycache__/
